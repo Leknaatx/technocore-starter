@@ -1,0 +1,8 @@
+# secrets — NEVER commit
+*.pem
+*.key
+identity.pem
+.env
+__pycache__/
+*.pyc
+.venv/
